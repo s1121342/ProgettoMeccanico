@@ -1,0 +1,32 @@
+id_veicolo,targa,marca,modello,anno_immatricolazione,chilometraggio,note,id_cliente
+1,AB123CD,Fiat,Panda,2015,85000,Nessun problema segnalato,1
+2,EF456GH,Volkswagen,Golf,2018,60000,Tagliando da fare,1
+3,ZA987XY,Ford,Fiesta,2012,120000,Cinghia cambiata a 100k,2
+4,BB222CC,BMW,Serie 1,2020,35000,Freni nuovi,3
+5,DD333EE,Audi,A3,2019,45000,Auto in perfette condizioni,4
+6,FF444GG,Renault,Clio,2017,75000,Ammaccatura fiancata destra,4
+7,HH555II,Peugeot,208,2021,20000,Controllo livelli olio,5
+8,LL666MM,Mercedes-Benz,Classe A,2016,90000,Problema sensore parcheggio,6
+9,NN777OO,Toyota,Yaris,2014,110000,Batteria sostituita 2023,7
+10,PP888QQ,Nissan,Qashqai,2018,65000,Verificare ammortizzatori,7
+11,RR999SS,Fiat,500,2022,15000,Auto usata poco dalla moglie,8
+12,TT111UU,Alfa Romeo,Giulietta,2015,130000,Spia motore accesa,8
+13,VV222ZZ,Jeep,Renegade,2019,50000,Controllo pressione gomme,9
+14,AA333BB,Dacia,Duster,2020,40000,Gomme usurate da cambiare,10
+15,CC444DD,Hyundai,Tucson,2021,25000,Revisione in scadenza,10
+16,EE555FF,Kia,Sportage,2017,80000,Filtro antiparticolato intasato,11
+17,GG666HH,Opel,Corsa,2013,140000,Frizione dura,12
+18,II777LL,Citroen,C3,2018,55000,Nessuna nota,13
+19,MM888NN,Seat,Leon,2016,95000,Tagliando regolare ogni 15k,14
+20,OO999PP,Lancia,Ypsilon,2014,105000,Distribuzione da rifare,15
+21,QQ111RR,Fiat,Grande Punto,2009,180000,Perde liquido radiatore,15
+22,SS222TT,Volkswagen,Polo,2020,30000,Nessuna anomalia,16
+23,UU333VV,Ford,Puma,2022,18000,Ancora in garanzia casa madre,16
+24,WW444XX,Renault,Captur,2019,48000,Olio da cambiare a breve,17
+25,YY555ZZ,Peugeot,3008,2021,22000,Controllo freni,18
+26,AB666YZ,Audi,Q3,2018,70000,Pastiglie posteriori finite,19
+27,EF777AB,BMW,X1,2017,85000,Sostituzione liquido freni,19
+28,IL888MN,Toyota,C-HR,2020,38000,Controllo sistema ibrido,20
+29,OP999QR,Suzuki,Swift,2015,115000,Graffi su paraurti anteriore,20
+30,ST111UV,Fiat,Tipo,2018,68000,Cigolio sospensioni su dossi,20
+1795103834,AA123AA,Honda,Civic,2020,0,,1795103670

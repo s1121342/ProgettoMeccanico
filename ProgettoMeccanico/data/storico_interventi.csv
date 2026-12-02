@@ -1,0 +1,17 @@
+id_ordine,data,tipo,descrizione,utente
+1794569124,2026-11-19 18:52:45,Aggiornamento,Ordine completato e fatturato,Sistema
+1795627857,2026-11-25 18:30:57,Aggiornamento,Ordine creato e assegnato a Roberto Terenzi,Roberto Terenzi
+1795627857,2026-11-25 18:30:57,Aggiornamento,Stato aggiornato a: In lavorazione,Roberto Terenzi
+1795627857,2026-11-25 19:09:29,Aggiornamento,Stato aggiornato a: In pausa,Roberto Terenzi
+1795627857,2026-11-25 19:09:29,Aggiornamento,Aggiunte 1.0 ore di lavoro,Roberto Terenzi
+1795627857,2026-11-25 19:09:29,Aggiornamento,attesa asciugatura pezzo,Roberto Terenzi
+1795627857,2026-11-26 10:44:04,Aggiornamento,Stato aggiornato a: In lavorazione,Titolare Officina
+1795627857,2026-11-26 10:44:31,Aggiornamento,Ordine completato e fatturato,Roberto Terenzi
+1795689042,2026-11-26 11:30:42,Aggiornamento,Ordine creato e assegnato a Roberto Terenzi,Roberto Terenzi
+1795689042,2026-11-26 11:30:42,Aggiornamento,Stato aggiornato a: In lavorazione,Roberto Terenzi
+1795689042,2026-11-26 11:35:48,Aggiornamento,Stato aggiornato a: In pausa,Titolare Officina
+1795689042,2026-11-26 11:47:31,Aggiornamento,Stato aggiornato a: In lavorazione,Titolare Officina
+1795689042,2026-11-26 11:47:43,Aggiornamento,Ordine completato e fatturato,Roberto Terenzi
+1796143080,2026-12-01 17:38:00,Aggiornamento,Ordine creato e assegnato a Roberto Terenzi,Roberto Terenzi
+1796143080,2026-12-01 17:38:00,Aggiornamento,Stato aggiornato a: In lavorazione,Roberto Terenzi
+1796143080,2026-12-01 17:38:45,Aggiornamento,Ordine completato e fatturato,Roberto Terenzi

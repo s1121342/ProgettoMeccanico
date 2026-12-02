@@ -1,0 +1,19 @@
+id,data_scadenza,descrizione,tipo,avviso_inviato,id_veicolo_rif,targa_rif
+0,2027-08-10 00:00:00,,Revisione,True,1,AB123CD
+0,2027-08-10 00:00:00,,Revisione,True,3,ZA987XY
+0,2027-08-11 00:00:00,,Revisione,True,6,FF444GG
+0,2027-08-12 00:00:00,,Revisione,False,4,BB222CC
+0,2027-08-12 00:00:00,,Revisione,False,2,EF456GH
+0,2026-08-12 00:00:00,,Revisione,True,3,ZA987XY
+0,2026-08-13 00:00:00,,Revisione,True,3,ZA987XY
+0,2027-08-10 00:00:00,,Tagliando,False,28,IL888MN
+9,2027-11-11 00:00:00,,Tagliando,False,7,HH555II
+10,2027-11-12 00:00:00,,Cambio Pneumatici,False,8,LL666MM
+1795103114,2026-11-19 16:46:13,Promemoria appuntamento #1795103113: ,Promemoria Appuntamento,True,3,ZA987XY
+1795103834,2026-11-19 16:58:13,Promemoria appuntamento #1795103834: Rif. PREV-202611-13 - Lavoro Preventivato,Promemoria Appuntamento,True,1795103834,AA123AA
+1795103929,2026-11-19 16:59:48,Promemoria appuntamento #1795103928: Rif. PREV-202611-10 - Lavoro Preventivato,Promemoria Appuntamento,True,17,GG666HH
+1795689034,2026-11-26 11:31:34,Promemoria appuntamento #1795689034: ,Promemoria Appuntamento,True,25,YY555ZZ
+1796143074,2026-12-01 17:38:53,Promemoria appuntamento #1796143074: ,Promemoria Appuntamento,True,12,TT111UU
+16,2029-12-03 00:00:00,,Revisione,False,12,TT111UU
+1796233765,2026-12-02 18:50:24,Promemoria appuntamento #1796233765: cambio olio,Promemoria Appuntamento,True,24,WW444XX
+1796234174,2026-12-02 18:57:14,Promemoria appuntamento #1796234174: ,Promemoria Appuntamento,True,6,DD333EE
