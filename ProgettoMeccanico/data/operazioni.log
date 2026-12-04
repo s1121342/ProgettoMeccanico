@@ -1,0 +1,273 @@
+[2026-07-25 12:55:05] Generato report di controllo crediti e debiti.
+[2026-07-25 12:56:03] Creato preventivo PREV-202607-1 per un totale di EUR 1.0
+[2026-07-25 12:56:08] Preventivo PREV-202607-1 convertito in Fattura. Saldo cliente 1 aumentato di EUR 1.0.
+[2026-07-25 12:56:35] Incassati EUR 1.0 dal cliente 1. Metodo: Contanti
+[2026-07-25 13:07:52] Creato preventivo PREV-202607-1 per un totale di EUR 166.0
+[2026-07-27 10:36:08] Creato preventivo PREV-202607-1 per un totale di EUR 45.0
+[2026-07-27 10:36:16] Annullato documento PREV-202607-1.
+[2026-07-27 10:36:26] Generato report di controllo crediti e debiti.
+[2026-07-27 10:36:37] Annullato documento PREV-202607-1.
+[2026-07-27 10:36:53] Preventivo PREV-202607-1 convertito in Fattura. Saldo cliente 1 aumentato di EUR 45.0.
+[2026-07-27 10:37:08] Incassati EUR 45.0 dal cliente 1. Metodo: Contanti
+[2026-07-27 10:37:17] Generato report di controllo crediti e debiti.
+[2026-07-27 10:51:14] Creato preventivo PREV-202607-1 per un totale di EUR 147.5
+[2026-07-27 10:52:44] Annullato documento PREV-202607-1.
+[2026-07-27 10:52:51] Annullato documento PREV-202607-1.
+[2026-07-27 10:54:16] Generato report di controllo crediti e debiti.
+[2026-07-27 11:10:03] Creato preventivo PREV-202607-1 per un totale di EUR 45.0
+[2026-07-27 11:10:11] Eliminato definitivamente il preventivo ID 1785143403.
+[2026-07-27 11:10:22] Creato preventivo PREV-202607-1 per un totale di EUR 45.0
+[2026-07-27 11:11:10] Il Preventivo PREV-202607-1 è stato accettato e convertito in Appuntamento.
+[2026-07-27 11:11:29] Eliminato definitivamente il preventivo ID 1785143422.
+[2026-07-27 11:27:08] Creato preventivo PREV-202607-1 per un totale di EUR 45.0
+[2026-07-27 11:27:53] Il Preventivo PREV-202607-1 è stato accettato e convertito in Appuntamento.
+[2026-07-27 11:28:08] Eliminato definitivamente il preventivo ID 1785144428.
+[2026-07-27 11:28:19] Creato preventivo PREV-202607-1 per un totale di EUR 45.0
+[2026-07-27 11:28:31] Eliminato definitivamente il preventivo ID 1785144499.
+[2026-07-27 12:45:12] Emessa in automatico FAT-202607-1. Stato: Emesso
+[2026-07-27 12:45:43] Creato preventivo PREV-202607-1 per un totale di EUR 45.0
+[2026-07-27 15:08:50] Creato preventivo PREV-202607-2 per un totale di EUR 45.0
+[2026-07-27 15:09:01] Preventivo PREV-202607-2 convertito in Fattura.
+[2026-07-27 15:10:06] Eliminata definitivamente la fattura ID 1785149112.
+[2026-07-27 15:10:11] Eliminato definitivamente il preventivo ID 1785149143.
+[2026-07-27 15:10:14] Eliminato definitivamente il preventivo ID 1785157730.
+[2026-07-27 15:10:17] Eliminata definitivamente la fattura ID 1785157730.
+[2026-07-27 15:11:29] Creato preventivo PREV-202607-1 per un totale di EUR 45.0
+[2026-07-27 15:57:55] Eliminato definitivamente il preventivo ID 1785157889.
+[2026-07-27 15:57:58] Creato preventivo PREV-202607-1 per un totale di EUR 45.0
+[2026-07-27 16:15:39] Il Preventivo PREV-202607-1 è stato accettato e convertito in Appuntamento.
+[2026-07-27 16:16:31] Emessa in automatico FAT-202607-1. Stato: Emesso
+[2026-07-27 16:17:20] Incassati EUR 1872.0 dal cliente 1. Metodo: Contanti
+[2026-07-27 16:44:16] Creato preventivo PREV-202607-2 per carlo rossi
+[2026-07-27 16:44:49] Il Preventivo PREV-202607-2 è stato accettato e convertito in Appuntamento.
+[2026-07-27 16:45:08] Emessa in automatico FAT-202607-2. Stato: Emesso
+[2026-07-27 16:45:59] Incassati EUR 54.9 dal cliente 1. Metodo: Contanti
+[2026-07-27 16:50:47] Creato preventivo PREV-202607-3 per carlo rossi
+[2026-07-27 16:51:01] Il Preventivo PREV-202607-3 è stato accettato e convertito in Appuntamento.
+[2026-07-27 16:51:26] Emessa in automatico FAT-202607-3. Stato: Emesso
+[2026-07-27 16:51:46] Incassati EUR 54.9 dal cliente 1. Metodo: Contanti
+[2026-07-27 17:03:09] Creato preventivo PREV-202607-4 per carlo rossi
+[2026-07-27 17:03:20] Il Preventivo PREV-202607-4 è stato accettato e convertito in Appuntamento.
+[2026-07-27 17:03:30] Emessa in automatico FAT-202607-4. Stato: Emesso
+[2026-07-27 17:03:46] Incassati EUR 20.9 dal cliente 1. Metodo: Contanti
+[2026-07-27 17:14:55] Emessa in automatico FAT-202607-5. Stato: Emesso
+[2026-07-27 17:16:16] Incassati EUR 54.9 dal cliente 1. Metodo: Contanti
+[2026-07-27 17:16:52] Creato preventivo PREV-202607-5 per camilla rossi
+[2026-07-27 17:17:07] Il Preventivo PREV-202607-5 è stato accettato e convertito in Appuntamento.
+[2026-07-27 17:17:15] Emessa in automatico FAT-202607-6. Stato: Emesso
+[2026-07-27 17:18:11] Eseguito backup di sicurezza fisico in: backup\Backup_Amministrativo_20260727_171811
+[2026-07-27 17:22:57] Creato preventivo PREV-202607-6 per giacomo anderlini
+[2026-07-27 17:23:09] Il Preventivo PREV-202607-6 è stato accettato e convertito in Appuntamento.
+[2026-07-27 17:23:16] Emessa in automatico FAT-202607-7. Stato: Emesso
+[2026-07-27 17:26:12] Creato preventivo PREV-202607-7 per camilla rossi
+[2026-07-27 17:26:29] Il Preventivo PREV-202607-7 è stato accettato e convertito in Appuntamento.
+[2026-07-27 17:26:35] Emessa in automatico FAT-202607-8. Stato: Emesso
+[2026-07-27 17:34:00] Emessa in automatico FAT-202607-9 intestata a Tizio Caio
+[2026-07-27 17:39:09] Eseguito backup completo del sistema.
+[2026-07-27 19:36:37] Emessa in automatico FAT-202607-1 intestata a Carlo Rossi
+[2026-07-27 19:44:57] Emessa in automatico FAT-202607-1 intestata a Carlo Rossi
+[2026-07-28 10:19:43] Emessa in automatico FAT-202607-2 intestata a Giacomo Anderlini
+[2026-07-28 10:31:43] Creato preventivo PREV-202607-8 per carlo rossi
+[2026-07-28 10:54:04] Creato preventivo PREV-202607-9 per carlo rossi
+[2026-07-29 11:57:19] Creato preventivo PREV-202607-10 per elisa sffd
+[2026-07-29 11:57:39] Il Preventivo PREV-202607-10 è stato accettato e convertito in Appuntamento.
+[2026-07-29 11:57:49] Eliminato definitivamente il preventivo ID 1785165972.
+[2026-07-29 11:57:54] Eliminato definitivamente il preventivo ID 1785228844.
+[2026-07-29 11:58:00] Preventivo PREV-202607-10 convertito in Fattura.
+[2026-07-29 15:49:35] Eseguito backup completo del sistema.
+[2026-07-29 15:52:40] Eseguito backup completo del sistema.
+[2026-08-06 17:03:54] Emessa in automatico FAT-202608-4 intestata a Elisa Sffd
+[2026-08-06 17:04:52] Emessa in automatico FAT-202608-5 intestata a Enrico Cor
+[2026-08-06 18:05:21] Emessa in automatico FAT-202608-6 intestata a Mario Rossi
+[2026-08-06 18:06:03] Incassati EUR 85.4 dal cliente 1. Metodo: Carta
+[2026-08-07 13:21:12] Emessa in automatico FAT-202608-2 intestata a Giulia Verdi
+[2026-08-07 15:05:44] Emessa in automatico FAT-202608-3 intestata a Giulia Verdi
+[2026-08-09 12:06:21] Emessa in automatico FAT-202608-4 intestata a Giulia Verdi
+[2026-08-09 12:35:20] Emessa in automatico FAT-202608-5 intestata a Francesca Neri
+[2026-08-09 12:39:33] Emessa in automatico FAT-202608-6 intestata a Martina Ferrari
+[2026-08-09 12:47:09] Emessa in automatico FAT-202608-7 intestata a Valentina Greco
+[2026-08-09 12:48:46] Emessa in automatico FAT-202608-8 intestata a Valentina Greco
+[2026-08-09 12:49:12] Emessa in automatico FAT-202608-9 intestata a Alessandro Russo
+[2026-08-09 12:50:24] Emessa in automatico FAT-202608-10 intestata a Lorenzo Colombo
+[2026-08-09 12:55:18] Emessa in automatico FAT-202608-11 intestata a Chiara Romano
+[2026-08-09 14:34:05] Emessa in automatico FAT-202608-1 intestata a Valentina Greco
+[2026-08-09 14:34:38] Emessa in automatico FAT-202608-2 intestata a Giulia Verdi
+[2026-08-09 14:35:26] Incassati EUR 314.76 dal cliente 1. Metodo: Contanti
+[2026-08-09 14:35:38] Incassati EUR 5.0 dal cliente 1. Metodo: Carta
+[2026-08-09 14:36:04] Creato preventivo PREV-202608-1 per Luca Bianchi
+[2026-08-09 14:36:08] Preventivo PREV-202608-1 convertito in Fattura.
+[2026-08-09 14:37:04] Il Preventivo PREV-202608-1 è stato accettato e convertito in Appuntamento.
+[2026-08-09 14:37:31] Annullato preventivo ID 1786278964.
+[2026-08-09 14:37:47] Annullata fattura ID 1786278845.
+[2026-08-09 15:24:44] Creato preventivo PREV-202608-2 per Mario Rossi
+[2026-08-09 15:25:06] Il Preventivo PREV-202608-2 è stato accettato e convertito in Appuntamento.
+[2026-08-09 15:25:13] Preventivo PREV-202608-2 convertito in Fattura.
+[2026-08-09 15:26:00] Emessa in automatico FAT-202608-5 intestata a Mario Rossi
+[2026-08-09 15:26:05] Annullata fattura ID 1786281960.
+[2026-08-09 15:30:07] Annullato preventivo ID 1786281884.
+[2026-08-09 15:30:10] Annullato preventivo ID 1786281884.
+[2026-08-09 15:30:13] Annullato preventivo ID 1786278964.
+[2026-08-09 15:30:17] Annullato preventivo ID 1786278964.
+[2026-08-09 15:33:47] Creato preventivo PREV-202608-3 per Mario Rossi
+[2026-08-09 15:33:51] Preventivo PREV-202608-3 convertito in Fattura.
+[2026-08-09 15:33:53] Preventivo PREV-202608-3 convertito in Fattura.
+[2026-08-09 15:35:44] Annullato preventivo ID 1786281884.
+[2026-08-09 15:35:49] Annullato preventivo ID 1786282427.
+[2026-08-09 15:38:59] Annullato preventivo ID 1786278964.
+[2026-08-09 15:39:45] Emessa in automatico FAT-202608-7 intestata a Luca Bianchi
+[2026-08-09 15:39:52] Annullata fattura ID 1786282785.
+[2026-08-09 17:17:24] Annullato preventivo ID 1786278964.
+[2026-08-09 17:17:29] Annullato preventivo ID 1786278964.
+[2026-08-09 17:19:26] Creato preventivo PREV-202608-4 per Mario Rossi
+[2026-08-09 17:19:29] Preventivo PREV-202608-4 convertito in Fattura.
+[2026-08-09 17:19:33] Annullato preventivo ID 1786288766.
+[2026-08-09 17:22:31] Creato preventivo PREV-202608-5 per Mario Rossi
+[2026-08-09 17:22:38] Preventivo PREV-202608-5 convertito in Fattura.
+[2026-08-09 17:22:47] Creato preventivo PREV-202608-6 per Mario Rossi
+[2026-08-09 17:24:13] Annullato preventivo ID 1786288766.
+[2026-08-09 17:27:04] Annullato preventivo ID 1786288951.
+[2026-08-10 14:55:51] Emessa in automatico FAT-202608-3 intestata a Luca Bianchi
+[2026-08-10 14:59:16] Emessa in automatico FAT-202608-4 intestata a Federica Lombardi
+[2026-08-10 15:14:36] Emessa in automatico FAT-202608-5 intestata a Luca Bianchi
+[2026-08-10 15:39:29] Incassati EUR 134.2 dal cliente 1. Metodo: Carta
+[2026-08-10 15:39:36] Incassati EUR 85.4 dal cliente 1. Metodo: Contanti
+[2026-08-10 15:40:10] Emessa in automatico FAT-202608-6 intestata a Luca Bianchi
+[2026-08-10 15:40:29] Emessa in automatico FAT-202608-7 intestata a Mario Rossi
+[2026-08-10 15:41:02] Incassati EUR 225.7 dal cliente 1. Metodo: Contanti
+[2026-08-10 15:53:26] Incassati EUR 20.0 dal cliente 1. Metodo: Contanti
+[2026-08-11 15:50:09] Emessa in automatico FAT-202608-8 intestata a Giulia Verdi
+[2026-08-11 15:55:33] Incassati EUR 34.9 dal cliente 1. Metodo: Contanti
+[2026-08-11 16:48:31] Creato preventivo PREV-202608-7 per Mario Rossi
+[2026-08-11 16:49:05] Il Preventivo PREV-202608-7 è stato accettato e convertito in Appuntamento.
+[2026-08-12 14:10:09] Incassati EUR 161.65 dal cliente 1. Metodo: Contanti
+[2026-08-12 16:13:18] Creato preventivo P-01 per Mario Rossi
+[2026-08-12 16:13:18] Preventivo P-01 convertito in Fattura.
+[2026-08-12 16:13:18] Creato preventivo P-02 per Mario Rossi
+[2026-08-12 16:13:18] Preventivo P-02 convertito in Fattura.
+[2026-08-12 16:16:27] Creato preventivo P-01 per Mario Rossi
+[2026-08-12 16:16:27] Preventivo P-01 convertito in Fattura.
+[2026-08-12 16:16:27] Creato preventivo P-02 per Mario Rossi
+[2026-08-12 16:16:27] Preventivo P-02 convertito in Fattura.
+[2026-08-12 16:16:27] Incassati EUR 300.0 dal cliente 1. Metodo: Bonifico
+[2026-08-12 16:18:56] Creato preventivo P-01 per Mario Rossi
+[2026-08-12 16:18:56] Preventivo P-01 convertito in Fattura.
+[2026-08-12 16:18:56] Creato preventivo P-02 per Mario Rossi
+[2026-08-12 16:18:56] Preventivo P-02 convertito in Fattura.
+[2026-08-12 16:18:56] Incassati EUR 300.0 dal cliente 1. Metodo: Bonifico
+[2026-11-12 10:03:24] Emessa in automatico FAT-202611-9 intestata a Francesca Neri
+[2026-11-12 10:04:26] Incassati EUR 50.0 dal cliente 4. Metodo: Contanti
+[2026-11-12 18:51:38] Emessa in automatico FAT-202611-10 intestata a Martina Ferrari
+[2026-11-12 18:53:13] Incassati EUR 103.70 dal cliente 6. Metodo: Contanti
+[2026-11-12 18:55:32] Creato preventivo PREV-202611-8 per Mario Rossi
+[2026-11-12 18:55:47] Preventivo PREV-202611-8 accettato.
+[2026-11-12 18:56:05] Il Preventivo PREV-202611-8 è stato accettato e convertito in Appuntamento.
+[2026-11-12 18:56:19] Creato preventivo PREV-202611-9 per Alessandro Russo
+[2026-11-12 18:56:29] Preventivo PREV-202611-9 rifiutato.
+[2026-11-13 10:42:14] Creato preventivo PREV-202611-10 per Valentina Greco
+[2026-11-13 11:32:40] Emessa in automatico FAT-202611-11 intestata a Mario Rossi
+[2026-11-13 12:15:53] Creato preventivo PREV-202611-11 per Mario Rossi
+[2026-11-13 12:15:58] Preventivo PREV-202611-11 accettato.
+[2026-11-13 12:16:07] Appuntamento collegato al preventivo PREV-202611-11, stato Accettato.
+[2026-11-16 12:08:13] Eseguito backup completo del sistema.
+[2026-11-16 12:33:53] Eseguito backup completo del sistema.
+[2026-11-17 18:45:25] Eseguito backup completo del sistema.
+[2026-11-17 18:52:07] Emessa in automatico FAT-202611-12 intestata a Mario Rossi
+[2026-11-17 18:53:13] Incassati EUR 164.00 dal cliente 1. Metodo: Contanti
+[2026-11-17 18:53:31] Incassati EUR 0.70 dal cliente 1. Metodo: Contanti
+[2026-11-17 19:13:17] Eseguito backup completo del sistema.
+[2026-11-17 19:18:14] Eseguito backup completo del sistema.
+[2026-11-17 19:20:58] Eseguito backup completo del sistema.
+[2026-11-17 19:24:05] Eseguito backup completo del sistema.
+[2026-11-17 19:26:29] Eseguito backup completo del sistema.
+[2026-11-17 19:30:34] Eseguito backup completo del sistema.
+[2026-11-17 19:51:49] Eseguito backup completo del sistema.
+[2026-11-18 09:36:14] Eseguito backup completo del sistema.
+[2026-11-18 10:03:46] Eseguito backup completo del sistema.
+[2026-11-18 10:22:32] Emessa in automatico FAT-202611-13 intestata a Chiara Romano
+[2026-11-18 10:23:13] Creato preventivo PREV-202611-12 per Alessandro Russo
+[2026-11-18 10:23:24] Preventivo PREV-202611-12 accettato.
+[2026-11-18 10:23:47] Appuntamento collegato al preventivo PREV-202611-12, stato Accettato.
+[2026-11-18 10:24:16] Emessa in automatico FAT-202611-14 intestata a Alessandro Russo
+[2026-11-18 10:37:34] Eseguito backup completo del sistema.
+[2026-11-18 10:48:07] Eseguito backup completo del sistema.
+[2026-11-18 10:48:13] Annullamento automatico appuntamento #1786459745 ([Mario Rossi] [AB123CD] - Rif. PREV-202608-7 - Lavoro Preventivato) del 11/08/2026 16:50: non avviato entro 7 giorni.
+[2026-11-18 10:48:49] Eseguito backup completo del sistema.
+[2026-11-18 11:16:51] Eseguito backup completo del sistema.
+[2026-11-18 11:18:45] Eseguito backup completo del sistema.
+[2026-11-18 11:20:30] Eseguito backup completo del sistema.
+[2026-11-18 11:20:44] Eseguito backup completo del sistema.
+[2026-11-18 12:23:06] Eseguito backup completo del sistema.
+[2026-11-18 12:47:38] Eseguito backup completo del sistema.
+[2026-11-18 19:20:17] Eseguito backup completo del sistema.
+[2026-11-19 09:45:41] Eseguito backup completo del sistema.
+[2026-11-19 16:07:36] Eseguito backup completo del sistema.
+[2026-11-19 16:11:44] Eseguito backup completo del sistema.
+[2026-11-19 16:45:49] Emessa in automatico FAT-202611-15 intestata a Luca Bianchi
+[2026-11-19 16:49:49] Incassati EUR 222.65 dal cliente 2. Metodo: Contanti
+[2026-11-19 16:53:46] Eseguito backup completo del sistema.
+[2026-11-19 16:54:54] Creato preventivo PREV-202611-13 per Giorgia Martinelli
+[2026-11-19 16:55:01] Preventivo PREV-202611-13 accettato.
+[2026-11-19 16:57:14] Appuntamento collegato al preventivo PREV-202611-13, stato Accettato.
+[2026-11-19 16:58:49] Appuntamento collegato al preventivo PREV-202611-10, stato Accettato.
+[2026-11-19 16:59:59] Emessa in automatico FAT-202611-16 intestata a Giorgia Martinelli
+[2026-11-19 17:13:43] Eseguito backup completo del sistema.
+[2026-11-19 17:17:17] Eseguito backup completo del sistema.
+[2026-11-19 17:36:02] Eseguito backup completo del sistema.
+[2026-11-19 17:37:54] Eseguito backup completo del sistema.
+[2026-11-19 17:39:14] Eseguito backup completo del sistema.
+[2026-11-19 18:52:45] Emessa in automatico FAT-202611-17 intestata a Mario Rossi
+[2026-11-19 18:54:34] Eseguito backup completo del sistema.
+[2026-11-25 18:30:23] Annullamento automatico appuntamento #1794995323 ([Sara Gallo] [MM888NN] - ) del 18/11/2026 10:49: non avviato entro 7 giorni.
+[2026-11-25 18:39:41] Eseguito backup completo del sistema.
+[2026-11-25 19:02:21] Eseguito backup completo del sistema.
+[2026-11-25 19:03:09] Eseguito backup completo del sistema.
+[2026-11-25 19:08:18] Eseguito backup completo del sistema.
+[2026-11-25 19:17:45] Eseguito backup completo del sistema.
+[2026-11-25 19:18:09] Eseguito backup completo del sistema.
+[2026-11-26 10:44:31] Emessa in automatico FAT-202611-18 intestata a Valentina Greco
+[2026-11-26 10:44:31] 📱📧 [INVIO SIMULATO SMS/EMAIL]: Destinatario Valentina Greco (3344455662 / vale.greco@email.it) — Veicolo pronto per il ritiro ([Valentina Greco] [GG666HH] - Rif. PREV-202611-10 - Lavoro Preventivato). Allegata Fattura n. FAT-202611-18 di €198.86 (Stato: Emesso, Scadenza: 26/11/2026).
+[2026-11-26 10:45:04] Eseguito backup completo del sistema.
+[2026-11-26 11:47:20] Eseguito backup completo del sistema.
+[2026-11-26 11:47:43] Emessa in automatico FAT-202611-19 intestata a Laura Giordano
+[2026-11-26 11:47:43] 📱📧 [INVIO SIMULATO SMS/EMAIL]: Destinatario Laura Giordano (3366677888 / laura.giordano@email.it) — Veicolo pronto per il ritiro ([Laura Giordano] [YY555ZZ] - ). Allegata Fattura n. FAT-202611-19 di €73.20 (Stato: Emesso, Scadenza: 26/11/2026).
+[2026-11-26 11:47:58] Incassati EUR 53.20 dal cliente 18. Metodo: Contanti
+[2026-11-26 11:48:08] Incassati EUR 20.00 dal cliente 18. Metodo: Carta
+[2026-11-26 11:49:19] Creato preventivo PREV-202611-14 per Martina Ferrari
+[2026-11-26 11:49:25] Preventivo PREV-202611-14 accettato.
+[2026-11-26 11:50:04] Eseguito backup completo del sistema.
+[2026-11-30 18:07:45] Eseguito backup completo del sistema.
+[2026-12-01 12:36:37] Creato preventivo P-01 per Mario Rossi
+[2026-12-01 12:36:37] Creato preventivo P-02 per Mario Rossi
+[2026-12-01 12:37:20] Creato preventivo P-01 per Mario Rossi
+[2026-12-01 12:37:20] Creato preventivo P-02 per Mario Rossi
+[2026-12-01 12:43:20] Creato preventivo P-01 per Mario Rossi
+[2026-12-01 12:43:20] Preventivo P-01 convertito in Fattura FAT-100.
+[2026-12-01 12:43:20] Creato preventivo P-02 per Mario Rossi
+[2026-12-01 12:43:20] Preventivo P-02 convertito in Fattura FAT-101.
+[2026-12-01 12:43:20] Incassati EUR 300.00 dal cliente 1. Metodo: Bonifico
+[2026-12-01 16:34:09] Eseguito backup completo del sistema.
+[2026-12-01 16:34:43] Eseguito backup completo del sistema.
+[2026-12-01 17:38:45] Emessa in automatico FAT-202612-20 intestata a Chiara Romano
+[2026-12-01 17:38:45] 📱📧 [INVIO SIMULATO SMS/EMAIL]: Destinatario Chiara Romano (3377788998 / chiara.romano@email.it) — Veicolo pronto per il ritiro ([Chiara Romano] [TT111UU] - ). Allegata Fattura n. FAT-202612-20 di €143.96 (Stato: Emesso, Scadenza: 01/12/2026).
+[2026-12-01 19:50:42] Eseguito backup completo del sistema.
+[2026-12-02 17:44:03] Creato preventivo P-01 per Mario Rossi
+[2026-12-02 17:44:03] Preventivo P-01 convertito in Fattura FAT-100.
+[2026-12-02 17:44:03] Creato preventivo P-02 per Mario Rossi
+[2026-12-02 17:44:03] Preventivo P-02 convertito in Fattura FAT-101.
+[2026-12-02 17:44:03] Incassati EUR 300.00 dal cliente 1. Metodo: Bonifico
+[2026-12-02 18:50:30] 📱 [NOTIFICA CLIENTE]: Gentile Simone Costa (3375566777), l'appuntamento per il veicolo WW444XX è stato aggiornato al 02/12/2026 18:50.
+[2026-12-02 18:50:41] 📱 [NOTIFICA CLIENTE]: Gentile Simone Costa (3375566777), l'appuntamento del 02/12/2026 18:50 per il veicolo WW444XX è stato annullato.
+[2026-12-02 18:55:42] Eseguito backup completo del sistema.
+[2026-12-02 18:56:14] 📱 [NOTIFICA CLIENTE]: Gentile Francesca Neri (3315566774), confermiamo l'appuntamento del 02/12/2026 18:57 per il veicolo FF444GG.
+[2026-12-02 18:56:39] 📱 [NOTIFICA CLIENTE]: Gentile Francesca Neri (3315566774), l'appuntamento per il veicolo DD333EE è stato aggiornato al 02/12/2026 18:57.
+[2026-12-02 18:56:45] 📱 [NOTIFICA CLIENTE]: Gentile Francesca Neri (3315566774), l'appuntamento del 02/12/2026 18:57 per il veicolo DD333EE è stato annullato.
+[2026-12-02 18:57:25] Eseguito backup completo del sistema.
+[2026-12-03 11:10:14] Eseguito backup completo del sistema.
+[2026-12-03 11:25:38] Eseguito backup completo del sistema.
+[2026-12-03 11:25:57] Eseguito backup completo del sistema.
+[2026-12-03 11:41:57] 📱 [NOTIFICA CLIENTE]: Gentile Davide Conti (3312233445), confermiamo l'appuntamento del 03/12/2026 11:42 per il veicolo QQ111RR.
+[2026-12-03 11:42:53] Emessa in automatico FAT-202612-21 intestata a Davide Conti
+[2026-12-03 11:42:53] 📱📧 [INVIO SIMULATO SMS/EMAIL]: Destinatario Davide Conti (3312233445 / davide.conti@email.it) — Veicolo pronto per il ritiro ([Davide Conti] [QQ111RR] - ). Allegata Fattura n. FAT-202612-21 di €115.90 (Stato: Emesso, Scadenza: 03/12/2026).
+[2026-12-03 12:23:52] 📱 [NOTIFICA CLIENTE]: Gentile Matteo Esposito (3356677887), confermiamo l'appuntamento del 03/12/2026 12:24 per il veicolo NN777OO.
+[2026-12-03 12:24:02] 📱 [NOTIFICA CLIENTE]: Gentile Matteo Esposito (3356677887), l'appuntamento del 03/12/2026 12:24 per il veicolo NN777OO è stato annullato.
+[2026-12-03 12:24:08] Eseguito backup completo del sistema.

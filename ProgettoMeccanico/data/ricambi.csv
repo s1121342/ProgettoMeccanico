@@ -1,0 +1,14 @@
+id_ricambio,codice,nome,descrizione,prezzo,giacenza,soglia
+1,OLIO-5W30,Olio Motore 5W30 1L,Olio sintetico alte prestazioni,12.5,17,10
+2,FILT-OLIO,Filtro Olio Universale,Filtro olio standard,8.0,31,5
+3,PAST-ANT,Pasticche Freni Anteriori,Set 4 pasticche asse anteriore,45.0,13,4
+4,BATT-60AH,Batteria 60Ah 540A,Batteria avviamento standard,65.0,7,2
+5,GOMM-205,Pneumatico 205/55 R16,Gomma 4 stagioni,75.0,13,8
+6,SPAZ-TERG,Spazzole Tergicristallo,Coppia spazzole 600/400mm,15.0,22,5
+7,CINGH-DIS,Kit Distribuzione,Cinghia dentata e rulli,120.0,6,2
+8,CAND-IRID,Candela Iridio,Candela accensione alte prestazioni,18.0,40,16
+9,DISC-FREN,Dischi Freno Anteriori,Coppia dischi ventilati,85.0,10,4
+10,LIQ-RAFF,Liquido Radiatore 1L,Liquido rosso protettivo,5.5,48,10
+11,FILT-ARIA,Filtro Aria Abitacolo,Filtro in carta,12.0,23,5
+12,LAMP-H7,Lampadina H7,Lampada alogena anabbagliante,6.5,59,20
+1795104399,FILT-ARIA,Filtro aria universale,,6.0,9,5
